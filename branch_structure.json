@@ -1,0 +1,18 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "feat/issue-894-feat-backend-campaign-geographic-diversity",
+    "main",
+    "origin"
+  ],
+  "parent": {
+    "feat/issue-894-feat-backend-campaign-geographic-diversity": "main",
+    "main": null,
+    "origin": "main"
+  },
+  "order": [
+    "main",
+    "feat/issue-894-feat-backend-campaign-geographic-diversity",
+    "origin"
+  ]
+}
